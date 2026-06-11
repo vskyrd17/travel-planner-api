@@ -1,2 +1,2 @@
 # travel-planner-api
-FastAPI application for travel planning with Art Institute  of Chicago API Integrator.
+Production-ready RESTful API for automated travel itinerary generation, featuring custom third-party API integrations and asynchronous data processing.
